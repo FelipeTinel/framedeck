@@ -3,7 +3,7 @@ from collections.abc import Iterator
 
 from sqlmodel import Session, create_engine
 
-DEFAULT_DATABASE_URL = "postgresql+psycopg://framedeck:framedeck@localhost:5432/framedeck"
+DEFAULT_DATABASE_URL = "postgresql+psycopg://framedeck:framedeck@localhost:5434/framedeck"
 
 
 def normalize_database_url(url: str) -> str:

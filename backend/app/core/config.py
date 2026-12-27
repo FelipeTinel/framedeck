@@ -15,7 +15,7 @@ class Settings(BaseSettings):
     )
 
     app_env: str = "development"
-    database_url: str = "postgresql+psycopg://framedeck:framedeck@localhost:5432/framedeck"
+    database_url: str = "postgresql+psycopg://framedeck:framedeck@localhost:5434/framedeck"
 
     jwt_secret_key: str = "dev-insecure-secret-change-in-production-32b"
     jwt_algorithm: str = "HS256"
