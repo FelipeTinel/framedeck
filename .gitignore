@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Frontend / Node
+node_modules/
+frontend/dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
